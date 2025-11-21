@@ -1,0 +1,1 @@
+JSON is a simple way to store and share data using key–value pairs, like a list of labels and their values. It’s easy to read, easy for computers to understand, and is commonly used to send data between websites and servers.
